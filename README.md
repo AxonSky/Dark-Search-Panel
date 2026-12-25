@@ -12,4 +12,4 @@ Fixes the white search panel bug in Windows 10 LTSC 2021 under dark mode.
 4. restarts `SearchApp.exe`.
 
 ## WARNING
-toggling light mode back on won't revert it, the only way to revert this is by putting the backed-up files back, so take good care of your backup if you hate your eyes.
+toggling light mode back on won't revert it, only way to revert this is by restoring the backup, so take good care of your backup if you hate your eyes.
